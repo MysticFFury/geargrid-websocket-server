@@ -1,0 +1,12 @@
+{
+  "name": "geargrid-websocket-server",
+  "version": "1.0.0",
+  "description": "Central WebSocket and HTTP broadcast server for GearGrid",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
